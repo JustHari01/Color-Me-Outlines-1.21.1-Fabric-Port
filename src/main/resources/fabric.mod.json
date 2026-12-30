@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "colormeoutlines",
+  "version": "${version}",
+  "name": "Color Me Outlines (UNOFFICIAL)",
+  "description": "Configurable block highlights",
+  "authors": [
+    "LordDeatHunter"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Color-Me-Outlines-1.21.1-Fabric-Port"
+  },
+  "license": "MIT",
+  "icon": "cmo.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "wraith.colormeoutlines.ColorMeOutlinesClient"
+    ],
+    "modmenu": [
+      "wraith.colormeoutlines.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "colormeoutlines.mixins.json"
+  ],
+  "accessWidener": "colormeoutlines.accesswidener",
+  "depends": {
+    "minecraft": "1.21.1",
+    "fabricloader": ">=0.16.14",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "contributors": [
+    "JustHari01"
+  ],
+  "suggests": {
+    "cloth-config2": ">=15.0.140",
+    "modmenu": ">=11.0.3"
+  }
+}
