@@ -10,4 +10,3 @@ Unofficial MIT port of [Color Me Outlines by LordDeatHunter](https://www.cursefo
 
 Build with JDK 21 and Gradle 8.14.3. Run `gradle -b check.gradle clean runClient` for the headless probe, then `gradle clean build` for release. The probe uses a vertex consumer without a graphical window.
 
-AI tools assisted with porting, testing, icon preparation and documentation.
